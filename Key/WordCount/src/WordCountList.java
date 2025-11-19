@@ -5,8 +5,8 @@ import java.util.*;
 public class WordCountList {
     public static void main(String[] args) throws FileNotFoundException {
         // read file into a map of [word --> number of occurrences]
-        List<String> words = new ArrayList<>();
-//        List<String> words = new LinkedList<>();
+//        List<String> words = new ArrayList<>();
+        List<String> words = new LinkedList<>();
 
         System.out.println("Reading the file...");
         // for this example the file is in the PARENT folder of WordCount so I must use ../mobydick.txt to find it.
@@ -21,8 +21,8 @@ public class WordCountList {
 //        }
 
         // instead of removing all words at the beginning of the list, remove every other word.
-        removeEveryOtherWordNotUsingAnIterator(words);
-//        removeEveryOtherWordUsingAnIterator(words);
+//        removeEveryOtherWordNotUsingAnIterator(words);
+        removeEveryOtherWordUsingAnIterator(words);
 
         System.out.println("Done.");
 
